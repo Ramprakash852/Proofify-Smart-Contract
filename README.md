@@ -1,6 +1,6 @@
 # Proofify
 
-A Hardhat-based Ethereum smart contract project. This repository contains the Solidity source for the Proofify contract, automated tests, deployment scripts, generated TypeChain typings, and configuration for local development, testing, and deployment.
+Proofify is an ERC-721–based blockchain protocol that issues verifiable skill and project proof NFTs for freelancers. Each NFT represents authenticated proof of work completed for a client. Minting is secured through client-side signature verification, ensuring only legitimate, approved work can be turned into an NFT.
 
 ## Table of Contents
 1. Overview
